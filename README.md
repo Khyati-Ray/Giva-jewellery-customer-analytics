@@ -1,4 +1,4 @@
-# Giva-jewellery-customer-analytics# GIVA Customer Analytics & RFM Segmentation
+# GIVA Customer Analytics & RFM Segmentation
 
 ## Project Overview
 
